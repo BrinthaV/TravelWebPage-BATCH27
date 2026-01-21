@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yatra Travel WebPage</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Flatpickr CSS -->
+<link href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container-fluid navbar-collapse me-5">
+            <a href="contact.html"><button class="btn-floating btn-primary btn-lg btn-block rounded-5 w-100"><span style="text-shadow: #4f4f4f; color: black; font-style: italic; font-weight: 800; font-size: large;">Register/Login</span></button></a>
+        </div>
+        <div class="container-fluid navbar-collapse d-flex justify-content-center align-items-center">
+            <a href="#"><img src="logo.png" alt="yatra" width="100"></a>
+        </div>
+        <div class="container-fluid navbar-collapse me-5" style="font-family:Arial, Helvetica, sans-serif; font-size: 13px;" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                      <a class="nav-link active" aria-current="page" href="#flights">FLIGHTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hotels">HOTELS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#monuments">MONUMENTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#holidays">HOLIDAYS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#locations">VISA</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#locations">TRAVEL</a>
+                        <ul class="dropdown-menu ">
+                            <li><a href="#">BUS</a></li>
+                            <li><a href="#">TRAIN</a></li>
+                            <li><a href="#">AIR-CARGO</a></li>
+                            <li><a href="#">WATER-CARGO</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#misc">MICE</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact"><img src="contact.jpg"  alt="contact" width="50px"></a>
+                    </li>
+                </ul>
+            </div>
+    </nav>
+    <section class="banner">
+        <!--<div class=" image-container bg-image object-fit-fill border rounded p-5 text-center shadow-1-strong rounded mb-5 text-white" style="background-image: url('banner.avif');">-->
+        <div class="image-container bg-image object-fit-cover border rounded text-center shadow-1-strong mb-3rounded text-dark">
+            <div class="container-fluid navbar-collapse">
+                <h1 class="fs-1; text-dark border rounded" style = "background: linear-gradient(90deg,#6e4c3c 0%, #fab868 80%);"> Book Flex Fares & Travel With Ease </style><br><span style='font-size: small;'>Fully refundable and no cancellation fees before departure</span></h1>
+            </div>
+            <img src="banner.avif" alt="banner" width="700" height="600">
+        </div> 
+    </section>
+    <section id="flights" class="bg-body-tertiary mt-5">
+        <div class="container w-75">
+            <div class="container w-100 fw-bolder fs-3 text-center" style="box-shadow:10px 10px 5px 0px rgba(0,0,0,0.75); background: linear-gradient(90deg,#9d9894 0%, #a7a5a6 80%);">
+                <h2>Book <span style="color: #6e4c3c;">Flights</span> to <span style="color: #6e4c3c;">United Arab Emirates</span> starting @<span style="color: #6e4c3c;"><i class="bi bi-currency-rupee"></i>8,999</span></h2><br>
+                <form>
+                    <div class="form-group d-flex row-cols-5 align-items-center justify-content-center">
+                        <label>Trip Type:</label>
+                        <div class="form-check text-md-start">
+                            <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1" checked>
+                            <label class="form-check-label" for="radioDefault1">One-Way</label>
+                        </div>
+                        <div class="form-check text-md-start">
+                            <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" >
+                            <label class="form-check-label" for="radioDefault2">Round-Trip
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group d-flex row-cols-4 align-items-center justify-content-center">
+                        <label>From:</label>
+                        <label>To:</label>
+                        <label>Departure Date:</label>
+                        <label>Return Date:</label>
+                    </div>
+                    <div class="form-group d-flex  row-cols-4 cols-xs-1 align-items-center justify-content-center">
+                        <div class="form-group">
+                        <select class="form-control d-flex align-items-center justify-content-center" aria-label="Default select example">
+                            <option selected>Select Airport</option>
+                            <option value="1">Abu Dhabi International Airport (AUH)</option>
+                            <option value="2">Chennai International Airport (MAA)</option>
+                            <option value="3">Dubai International Airport (DXB)</option>
+                            <option value="4">Sharjah International Airport (SHJ)</option>
+                            <option value="5">London Heathrow Airport (LHR)</option>
+                            <option value="6">John F. Kennedy International Airport (JFK)</option>
+                        </select>
+                        </div>
+                        <div class="form-group">
+                        <select class="form-control d-flex align-items-center justify-content-center" aria-label="Default select example">
+                            <option selected>Select Airport</option>
+                            <option value="1">Abu Dhabi International Airport (AUH)</option>
+                            <option value="2">Chennai International Airport (MAA)</option>
+                            <option value="3">Dubai International Airport (DXB)</option>
+                            <option value="4">Sharjah International Airport (SHJ)</option>
+                            <option value="5">London Heathrow Airport (LHR)</option>
+                            <option value="6">John F. Kennedy International Airport (JFK)</option>
+                        </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="datepicker" class="form-control" placeholder="Select a date">
+                            
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="datepicker" class="form-control" placeholder="Select a date">
+                            
+                        </div>
+
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-secondary btn-sm focus-ring py-1 px-2" type="button">
+                            SEARCH FLIGHTS 
+                        </button>
+                        
+                    </div>
+                    
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <!-- Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+        flatpickr("#datepicker", {
+        dateFormat: "Y-m-d", // Adjust the format as needed (e.g., Y-m-d, d-m-Y, etc.)
+        allowInput: true // Allows manual input
+        });
+    });
+    </script>
+
+    <script>
+// Get the button
+let mybutton = document.getElementById("myBtn");
+
+// When the user scrolls down 20px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+
+    <main class="main-container">
+        <button type="button" class="btn btn-danger rounded-top-5 btn-lg sticky-top float-end" id="btn-back-to-top" onclick="topFunction()">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <div class="container mt-5 align-items-center justify-content-center b-2 border-secondary rounded-5" style="background-color: #eeecea; box-shadow: -24px 10px 53px 0px rgba(0,0,0,0.75);">
+            <h1 class="fs-3 border-bottom">How to book a flight ticket with Emirates</h1>
+            <p class="fs-5">To find the right air ticket for your trip, just enter the location you’re flying from and your flight destination. Enter your dates, class of travel and the number of passengers. Select ’Search flights’ to continue with the online flight booking process and book a flight ticket that suits your travel plans.</p>
+            <h1 class="fs-3 border-bottom">Compare flight ticket fares</h1>
+            <p class="fs-5">Choose from a range of fares that give you more benefits on your journey. You can choose Emirates fares that give you more baggage allowance, free seat selection and greater flexibility to change your travel dates. Some fares also offer upgrade options and more Skywards Miles.</p>
+        </div>
+
+        <section class="container bg-body-secondary align-items-center justify-content-center mt-5" style="width: 50%;">
+            <div class="container">
+                <h2>Deals of the Day</h2>
+                <div id="myCarousel" class="carousel slide" data-ride="carousel">
+                    <!-- Indicators -->
+                    <ol class="carousel-indicators">
+                    <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#myCarousel" data-slide-to="1"></li>
+                    <li data-target="#myCarousel" data-slide-to="2"></li>
+                    <li data-target="#myCarousel" data-slide-to="3"></li>
+                    <li data-target="#myCarousel" data-slide-to="4"></li>
+                    <li data-target="#myCarousel" data-slide-to="5"></li>
+                    </ol>
+
+                    <!-- Wrapper for slides -->
+                    <div class="carousel-inner align-items-center justify-content-center p-xl-5">
+
+                    <div class="item active">
+                        
+                        <img class="card-body" src="offer1.jpg" alt="Ferrari" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h5>Family Time In Abu Dhabi With Free Miracle Garden- Land Only</h5>
+                        <p>The city of many firsts, Abu Dhabi has become one of the top tourist destinations in the world today. It is the first preference.</p>
+                        <p>4 nights for AED 4,999</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="offer2.jpg" alt="waterworld" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark ">
+                        <h5>Kids Special Dubai With Free Ski Dubai & Dubai Dolphinarium</h5>
+                        <p>Embark on a magical journey to Dubai, where wonders await both young and old, A paradise of endless adventures.</p>
+                        <p>4 nights for AED 5,299</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="item">
+                        <img src="offer3.jpg" alt="marina" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h3>Discover Dubai's Splendor With An Exclusive Night At Palm Jumeirah</h3>
+                        <p>In the heart of the Arabian Gulf lies the extravagant cityscape of Dubai, where opulence and grandeur blend seamlessly</p>
+                        <p>5 nights for AED 3,299</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="offer4.jpg" alt="New York" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h3>Dubai - Raviz Centre Point Special</h3>
+                        <p>Dubai is modern, rustic, and at some places traditional all at once. With fancy malls, vibrant shopping centres, numerous places.</p>
+                        <p>5 nights for AED 4,249</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="offer5.jpg" alt="New York" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h3>Marhaba Dubai With Desert Safari</h3>
+                        <p>Explore Dubai in all its glory with Yatra's Dubai Holidays. From the air-conditioned interior of a 4X4, see the sands of the dunes.</p>
+                        <p>4 nights for AED 5,249</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="offer6.jpg" alt="New York" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h3>Honeymoon In Dubai ( Land Only)</h3>
+                        <p>Dubai is a perfect amalgamation of luxury, modern architecture and Arabic culture. A city protective of its traditions yet offering</p>
+                        <p>4 nights for AED 5,999</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="offer7.jpg" alt="New York" style="width:100%;">
+                        <div class="carousel-caption text-bg-dark">
+                        <h3>Dubai Dhamaka - Ex Delhi</h3>
+                        <p>Glittering like a jewel of the desert, the glamorous city of Dubai is a land of dreams. Ultramodern skyscrapers rising against anan azure sky forms the gleaming skyline of this cosmopolitan city.</p>
+                        <p>4 nights for AED 5,999</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                
+                    </div>
+
+                    <!-- Left and right controls -->
+                    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left"></span>
+                    <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right"></span>
+                    <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                </div>
+        </section>
+        <section id="hotels" class="container bg-body-secondary align-items-center justify-content-center mt-5" style="width: 75%;">
+        <h1 class="fs-1">Top destinations for United Arab Emirates city trips</h1>
+        <h5 class="fs-5">Find hotels in some of the most popular cities in the United Arab Emirates</h1>
+        <div id="carouselExampleCaptions" class="carousel carousel-dark slide" data-bs-ride="false">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="card-group">
+                        <div class="card">
+                            <img src="dubai.webp" class="card-img-top" alt="dubai">
+                            <div class="card-body">
+                                <h5 class="card-title">Dubai</h5>
+                                <p class="card-text">Shopping, Tourist attractions, Luxury brand shopping.</p>
+                                <p class="card-text"><small class="text-muted">28779 hotels</small></p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="abudhabi.webp" class="card-img-top" alt="abudhabi">
+                            <div class="card-body">
+                                <h5 class="card-title">Abu Dhabi</h5>
+                                <p class="card-text">Relaxation, Shopping, Family friendly trips.</p>
+                                <p class="card-text"><small class="text-muted">2364 hotels</small></p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="sharjah.webp" class="card-img-top" alt="sharjah">
+                            <div class="card-body">
+                                <h5 class="card-title">Sharjah</h5>
+                                <p class="card-text">Family friendly trips, Shopping, Relaxation.</p>
+                                <p class="card-text"><small class="text-muted">691 hotels</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card-group">
+                        <div class="card">
+                            <img src="Ajman.webp" class="card-img-top" alt="Ajman">
+                            <div class="card-body">
+                                <h5 class="card-title">Ajman</h5>
+                                <p class="card-text">Beaches, Relaxation, Family friendly trips.</p>
+                                <p class="card-text"><small class="text-muted">617 hotels</small></p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="rasalkhaimah.webp" class="card-img-top" alt="rasalkhaimah">
+                            <div class="card-body">
+                            <h5 class="card-title">Ras-Al-Khaimah</h5>
+                            <p class="card-text">Relaxation, Beaches, Family friendly trips.</p>
+                            <p class="card-text"><small class="text-muted">582 hotels</small></p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="fujairah.webp" class="card-img-top" alt="fujairah">
+                            <div class="card-body">
+                                <h5 class="card-title">Fujairah</h5>
+                                <p class="card-text">Relaxation, Beaches, Mountains.</p>
+                                <p class="card-text"><small class="text-muted">176 hotels</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card-group">
+                    <div class="card">
+                        <img src="yasisland.webp" class="card-img-top" alt="yasisland">
+                        <div class="card-body">
+                        <h5 class="card-title">Yas Island</h5>
+                        <p class="card-text">Explore theme parks, race tracks, and other experiences when you stay on Yas Island!.</p>
+                        <p class="card-text"><small class="text-muted">80 hotels</small></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="dubaimarina.webp" class="card-img-top" alt="dubaimarina">
+                        <div class="card-body">
+                        <h5 class="card-title">Dubai Marina</h5>
+                        <p class="card-text">Soaring skyscrapers, watersports, family fun and fabulous flavours – there's something for everyone at Dubai Marina.</p>
+                        <p class="card-text"><small class="text-muted">54 hotels</small></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="cruise.webp" class="card-img-top" alt="cruise">
+                        <div class="card-body">
+                            <h5 class="card-title">Cruise Stay at Dubai</h5>
+                            <p class="card-text"> luxurious cruises with comfortable accommodations, allowing you to explore the city's attractions and enjoy its vibrant culture.</p>
+                            <p class="card-text"><small class="text-muted">25 cruise</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    
+</section>
+
+    
+
+        <div id="monuments" class="container mt-5 align-items-center justify-content-center">
+            <h2 class="fs-2">Visit Famous Places All over the World with us</h2>
+			<div class="row align-items-stretch retro-layout">
+				<div class="col-md-4">
+                    <div class="bg-image hover-overlay hover-zoom hover-shadow ripple">
+					<a href="#" class="h-entry mb-30 v-height gradient">
+
+						<div class="featured-img" style="background-image: url('pic1.jpg');"></div>
+
+						<div class="text">
+							<span class="date">5 Days To Explore Dubai</span>
+							<h2>Burj Khalifa - The world's tallest Building to Visit </h2>
+						</div>
+					</a>
+                    </div>
+					<a href="#" class="h-entry v-height gradient">
+
+						<div class="featured-img" style="background-image: url('pic2.jpg');"></div>
+
+						<div class="text">
+							<span class="date">4 Days pack to Visit Abu Dhabi</span>
+							<h2>The grand beauty of Sheikh Zayed Mosque with its domes & shining chandeliers @ Abu Dhabi</h2>
+						</div>
+					</a>
+				</div>
+				<div class="col-md-4">
+					<a href="#" class="h-entry img-5 h-100 gradient">
+
+						<div class="featured-img" style="background-image: url('pic3.jpg');"></div>
+
+						<div class="text">
+							<span class="date">Explore Sharjah in 3 Days</span>
+							<h2>Sharjah is a major port city and the third-most populous city in the United Arab Emirates</h2>
+						</div>
+					</a>
+				</div>
+				<div class="col-md-4">
+					<a href="#" class="h-entry mb-30 v-height gradient">
+
+						<div class="featured-img" style="background-image: url('pic4.jpg');"></div>
+
+						<div class="text">
+							<span class="date">2 Days @ Ras al khaimah</span>
+							<h2>Book Ras Al Khaimah Beach Hotels today!</h2>
+						</div>
+					</a>
+					<a href="#" class="h-entry v-height gradient">
+
+						<div class="featured-img" style="background-image: url('pic5.jpg');"></div>
+
+						<div class="text">
+							<span class="date">Fujairah Tour for 4 Days</span>
+							<h2> Fujairah's Sea experience to stay at Resort and discover more related to Sea.</h2>
+						</div>
+					</a>
+				</div>
+			</div>
+		</div>
+        <section id="holidays" class="container bg-body-secondary align-items-center justify-content-center mt-5" style="width: 75%;">
+             <p class="Italy shadow-1-strong fs-2">Explore Holidays</p>
+            <div class="marquee-container overflow-hidden bg-light shadow-sm">
+        <div class="marquee-content d-flex align-items-center row">
+           
+            <div class="card col marquee-item px-4 py-2 mx-2" style="width: 30rem;">
+                <img class="card-img-top" src="holiday1.jpg" alt="holiday1">
+                <div class="card-body"> 
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="card col marquee-item px-4 py-2 mx-2 " style="width: 18rem;">
+                <img class="card-img-top" src="holiday2.jpg" alt="holiday2">
+                <div class="card-body">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="card col marquee-item px-4 py-2  mx-2" style="width: 18rem;">
+                <img class="card-img-top" src="holiday3.jpg" alt="holiday3">
+                <div class="card-body">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="card col marquee-item px-4 py-2 mx-2" style="width: 18rem;">
+                <img class="card-img-top" src="holiday4.jpg" alt="holiday4">
+                <div class="card-body">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="card col marquee-item px-4 py-2 mx-2" style="width: 18rem;">
+                <img class="card-img-top" src="holiday5.jpg" alt="holiday5">
+                <div class="card-body">
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+        </div>
+        </section>
+
+        <div class="container mt-5 w-75">
+            <h2 class="fs-2">Fly to the most popular airports</h2>
+            <div class="container-fluid">
+                <div class="row justify-content-md-center pb-2">
+                    <div class="col col-auto border border-secondary rounded-5">
+                        <a class="text-dark fs-3" href="#"><img src="takeoff.png">Dubai International Airport (DXB) <p class="text-muted">Dubai, United Arab Emirates</p></a>
+                    </div>
+                    <div class="col col-auto border border-secondary rounded-5">
+                        <a class="text-dark fs-3" href="#"><img src="takeoff.png">Abu Dhabi International Airport (AUH) <p class="text-muted">Abu Dhabi, United Arab Emirates</p></a>
+                    </div>
+                </div>
+            </div>  
+        </div>
+
+        <div class="container d-flex align-items-center justify-content-center m-5">
+            <button type="button" class="btn btn-primary btn-lg btn-block w-25" onclick="showMore()">Show More +</button>
+        </div>
+        <div id = "misc" class="container d-flex align-items-center justify-content-center bg-body-tertiary border-bottom">
+            <h2 class="fs-2 ">Our recommendation with Most popular airlines by number of flights. <br><span style="font-size: small;"> list below is sorted by the number of flights next month with any United Arab Emirates-based airport.</span></h2>
+            
+            <img src="airlines.png" width="50%">
+        </div>
+        <section class="bg-light py-3 py-md-5 mt-5">
+  <div id="contact" class="container p-5">
+    <div class="row gy-3 gy-md-4 gy-lg-0 align-items-md-center">
+      <div class="col-12 col-lg-6">
+        <div class="row justify-content-xl-center">
+          <div class="col-12 col-xl-11">
+            <h2 class="h1 mb-3">Get in touch</h2>
+            <p class="lead fs-4 text-secondary mb-5">We're always on the lookout to work with new clients. If you're interested in booking with us, please get in touch in one of the following ways.</p>
+            <div class="d-flex mb-5">
+              <div class="me-4 text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-geo" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8 1a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.319 1.319 0 0 0-.37.265.301.301 0 0 0-.057.09V14l.002.008a.147.147 0 0 0 .016.033.617.617 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.619.619 0 0 0 .146-.15.148.148 0 0 0 .015-.033L12 14v-.004a.301.301 0 0 0-.057-.09 1.318 1.318 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465-1.281 0-2.462-.172-3.34-.465-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="mb-3">Address</h4>
+                <address class="mb-0 text-secondary">8014 Al Maria Island, Al Dhana, Abu Dhabi, United Arab Emirates</address>
+              </div>
+            </div>
+            <div class="row mb-5">
+              <div class="col-12 col-sm-6">
+                <div class="d-flex mb-5 mb-sm-0">
+                  <div class="me-4 text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-telephone-outbound" viewBox="0 0 16 16">
+                      <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511zM11 .5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V1.707l-4.146 4.147a.5.5 0 0 1-.708-.708L14.293 1H11.5a.5.5 0 0 1-.5-.5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="mb-3">Phone</h4>
+                    <p class="mb-0">
+                      <a class="link-secondary text-decoration-none" href="tel:+9715057922430">(505) 792-2430</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="d-flex mb-0">
+                  <div class="me-4 text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-envelope-at" viewBox="0 0 16 16">
+                      <path d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2H2Zm3.708 6.208L1 11.105V5.383l4.708 2.825ZM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2-7-4.2Z" />
+                      <path d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648Zm-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="mb-3">E-Mail</h4>
+                    <p class="mb-0">
+                      <a class="link-secondary text-decoration-none" href="mailto:demo@yourdomain.com">yatra@gmail.com</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex">
+              <div class="me-4 text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-alarm" viewBox="0 0 16 16">
+                  <path d="M8.5 5.5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9V5.5z" />
+                  <path d="M6.5 0a.5.5 0 0 0 0 1H7v1.07a7.001 7.001 0 0 0-3.273 12.474l-.602.602a.5.5 0 0 0 .707.708l.746-.746A6.97 6.97 0 0 0 8 16a6.97 6.97 0 0 0 3.422-.892l.746.746a.5.5 0 0 0 .707-.708l-.601-.602A7.001 7.001 0 0 0 9 2.07V1h.5a.5.5 0 0 0 0-1h-3zm1.038 3.018a6.093 6.093 0 0 1 .924 0 6 6 0 1 1-.924 0zM0 3.5c0 .753.333 1.429.86 1.887A8.035 8.035 0 0 1 4.387 1.86 2.5 2.5 0 0 0 0 3.5zM13.5 1c-.753 0-1.429.333-1.887.86a8.035 8.035 0 0 1 3.527 3.527A2.5 2.5 0 0 0 13.5 1z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="mb-3">Opening Hours</h4>
+                <div class="d-flex mb-1">
+                  <p class="text-secondary fw-bold mb-0 me-5">Mon - Fri</p>
+                  <p class="text-secondary mb-0">9am - 5pm</p>
+                </div>
+                <div class="d-flex">
+                  <p class="text-secondary fw-bold mb-0 me-5">Sat - Sun</p>
+                  <p class="text-secondary mb-0">9am - 2pm</p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="bg-white border rounded shadow-sm overflow-hidden">
+          <form action="#!">
+            <div class="row gy-4 gy-xl-5 p-4 p-xl-5">
+              <div class="col-12">
+                <label for="fullname" class="form-label">Full Name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fullname" name="fullname" value="" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                      <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z" />
+                    </svg>
+                  </span>
+                  <input type="email" class="form-control" id="email" name="email" value="" required>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="phone" class="form-label">Phone Number</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                      <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                    </svg>
+                  </span>
+                  <input type="tel" class="form-control" id="phone" name="phone" value="">
+                </div>
+              </div>
+              <div class="col-12">
+                <label for="subject" class="form-label">Subject <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="subject" name="subject" value="" required>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message <span class="text-danger">*</span></label>
+                <textarea class="form-control" id="message" name="message" rows="3" required></textarea>
+              </div>
+              <div class="col-12">
+                <div class="d-grid">
+                  <button class="btn btn-primary btn-lg" type="submit">Send Message</button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <div class="container mt-5 w-75">
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Countries-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Region-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Cities-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Districts-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Airports-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Hotels-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Places of interest-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Vacation Homes-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Apartments-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Resorts-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Villas-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Hostels-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">B&Bs-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Guest Houses-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Unique places to stay-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">All destinations-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">All flight destinations-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">All car rental locations-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">All vacation destinations-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Guides-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Discover-</a>
+            <a class="fs-5 link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover" href="#">Discover monthly stays</a>
+        </div>
+    </main>
+</body>
+<!-- Remove the container if you want to extend the Footer to full width. -->
+
+
+  <footer style="background-color: #ffede7;">
+    <div class="container p-4">
+      <div class="row">
+        <div class="col-lg-2 col-md-6 mb-5">
+          <h5 class="mb-3" style="letter-spacing: 2px; color: #7f4722;">Support</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Manage your trips</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Contact Customer Sercvice</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Safety Resource Center</a>
+            </li>
+            <li>
+              <a href="#!" style="color: #4f4f4f;">Manage Resource</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-8">
+          <h5 class="mb-3" style="letter-spacing: 2px; color: #7f4722;">Discover</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Seasonal and Holiday Deals</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Yatra for Business</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Flight Finder</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Restaurant Reservations</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Car Rental</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Travel review Awards</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Travel Articles</a>
+            </li>
+            <li>
+              <a href="#!" style="color: #4f4f4f;">Yatra for Travel Agents</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-6">
+          <h5 class="mb-3" style="letter-spacing: 2px; color: #7f4722;">Terms & Settings</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Privacy Notice</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Terms of Service</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Accessibility Statment</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Partner Dispute</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Modern Slavery Statment</a>
+            </li>
+            <li>
+              <a href="#!" style="color: #4f4f4f;">Human Rights Statment</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5 class="mb-3" style="letter-spacing: 2px; color: #7f4722;">Partner</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Extranet Login</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Partner help</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">List your Property</a>
+            </li>
+            <li>
+              <a href="#!" style="color: #4f4f4f;">Become an Affiliate</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-8">
+          <h5 class="mb-3" style="letter-spacing: 2px; color: #7f4722;">About</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">About Yatrs</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">How we work</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Sustainability</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Press center</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Careers</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">Investor Relations</a>
+            </li>
+            <li class="mb-1">
+              <a href="#!" style="color: #4f4f4f;">corporate Contact</a>
+            </li>
+            <li>
+              <a href="#!" style="color: #4f4f4f;">Content Guidliness and Reporting</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-8">
+            <a href="#"><image src="lang.png" data-target="#Modal4" data-toggle="modal" style="width:30px;height:30px;margin-left:10px;margin-bottom:10px;border: 2px solid black; border-radius: 15px;" title="Select language"/></a>
+            <a href="#"><button type="button" class="btn btn-light fs-3" data-target="#Modal3" data-toggle="modal" style="width:50px;height:30px;margin-left:10px;margin-bottom:10px;border: 2px solid black; border-radius: 15px;" title="Select Currency">AED</button></a>
+        </div>
+        <div class="modal" id="Modal4" width="40rem" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <select id="languages" name="languages" class="form-select">
+                            <option>language</option>
+                            <option value="af">Afrikaans</option>
+                            <option value="sq">Albanian - (Shqip)</option>
+                            <option value="am">Amharic - (አማርኛ)</option>
+                            <option value="ar">Arabic - (العربية)</option>
+                            <option value="an">Aragonese - (Aragonés)</option>
+                            <option value="hy">Armenian - (Հայերեն)</option>
+                            <option value="ast">Asturian - (Asturianu)</option>
+                            <option value="ay">Aymara - (Aymar aru)</option>
+                            <option value="az">Azerbaijani - (Azərbaycan dili)</option>
+                            <option value="eu">Basque - (Euskara)</option>
+                            <option value="be">Belarusian - (Беларуская)</option>
+                            <option value="bn">Bengali - (বাংলা)</option>
+                            <option value="brx">Bodo - (बर')</option>
+                            <option value="bs">Bosnian - (Bosanski)</option>
+                            <option value="br">Breton - (Brezhoneg)</option>
+                            <option value="bg">Bulgarian - (Български)</option>
+                            <option value="ca">Catalan - (Català)</option>
+                            <option value="ckb">Central - Kurdish (کوردی)</option>
+                            <option value="ce">Chechen (Нохчийн мотт)</option>
+                            <option value="zh">Chinese (中文)</option>
+                            <option value="zh-HK">Chinese Hong Kong - (中文 - 香港)</option>
+                            <option value="zh-CN">Chinese Simplified - (中文简体)</option>
+                            <option value="zh-TW">Chinese Traditional - (中文繁體)</option>
+                            <option value="co">Corsican - (Corsu)</option>
+                            <option value="hr">Croatian - (Hrvatski)</option>
+                            <option value="cs">Czech - (Čeština)</option>
+                            <option value="da">Danish - (Dansk)</option>
+                            <option value="dv">Dhivehi - (ދިވެހި)</option>
+                            <option value="nl">Dutch (Nederlands)</option>
+                            <option value="dz">Dzongkha (རྫོང་ཁ)</option>
+                            <option value="en">English</option>
+                            <option value="en-AU">English (Australia)</option>
+                            <option value="en-CA">English (Canada)</option>
+                            <option value="en-IN">English (India)</option>
+                            <option value="en-NZ">English (New Zealand)</option>
+                            <option value="en-ZA">English (South Africa)</option>
+                            <option value="en-GB">English (United Kingdom)</option>
+                            <option value="en-US">English (United States)</option>
+                            <option value="eo">Esperanto</option>
+                            <option value="et">Estonian (Eesti)</option>
+                            <option value="ee">Ewe (Eʋegbe)</option>
+                            <option value="fo">Faroese - (Føroyskt)</option>
+                            <option value="fil">Filipino (Wikang Filipino)</option>
+                            <option value="fi">Finnish (Suomi)</option>
+                            <option value="fr">French (Français)</option>
+                            <option value="fr-CA">French Canada - (Français Canada)</option>
+                            <option value="fr-FR">French France - (Français France)</option>
+                            <option value="fr-CH">French Switzerland - (Français Suisse)</option>
+                            <option value="gl">Galician - (Galego)</option>
+                            <option value="ka">Georgian - (ქართული)</option>
+                            <option value="de">German - (Deutsch)</option>
+                            <option value="de-AT">German Austria  - (Deutsch Österreich)</option>
+                            <option value="de-DE">German Germany  - (Deutsch Deutschland)</option>
+                            <option value="de-LI">German Liechtenstein  - (Deutsch Liechtenstein)</option>
+                            <option value="de-CH">German Switzerland  - (Deutsch Schweiz)</option>
+                            <option value="el">Greek - (Ελληνικά)</option>
+                            <option value="gn">Guarani - (Avañe'ẽ)</option>
+                            <option value="gu">Gujarati - (ગુજરાતી)</option>
+                            <option value="ha">Hausa - (هَوُسَ)</option>
+                            <option value="haw">Hawaiian - (ʻŌlelo Hawaiʻi)</option>
+                            <option value="he">Hebrew - (עברית)</option>
+                            <option value="hi">Hindi - (हिन्दी)</option>
+                            <option value="hu">Hungarian - (Magyar)</option>
+                            <option value="is">Icelandic - (Íslenska)</option>
+                            <option value="id">Indonesian - (Bahasa Indonesia)</option>
+                            <option value="ia">Interlingua</option>
+                            <option value="iu">Inuktitut - (ᐃᓄᒃᑎᑐᑦ)</option>
+                            <option value="ga">Irish - (Gaeilge)</option>
+                            <option value="it">Italian - (Italiano)</option>
+                            <option value="it-IT">Italian Italy - (Italiano Italia)</option>
+                            <option value="it-CH">Italian Switzerland - (Italiano - Svizzera)</option>
+                            <option value="ja">Japanese - (日本語)</option>
+                            <option value="kl">Kalaallisut - (Kalaallisut)</option>
+                            <option value="kn">Kannada - (ಕನ್ನಡ)</option>
+                            <option value="ks">Kashmiri - (कॉशुर / كٲشُر‎)</option>
+                            <option value="kk">Kazakh - (Қазақ тілі)</option>
+                            <option value="km">Khmer - (ខ្មែរ)</option>
+                            <option value="rw">Kinyarwanda - (Ikinyarwanda)</option>
+                            <option value="ko">Korean - (한국어)</option>
+                            <option value="ku">Kurdish - (Kurdî)</option>
+                            <option value="ky">Kyrgyz - (Кыргызча)</option>
+                            <option value="lo">Lao - (ລາວ)</option>
+                            <option value="la">Latin - (Latina)</option>
+                            <option value="lv">Latvian - (Latviešu)</option>
+                            <option value="ln">Lingala - (Lingála)</option>
+                            <option value="lt">Lithuanian - (Lietuvių)</option>
+                            <option value="lg">Luganda - (Luganda)</option>
+                            <option value="lb">Luxembourgish - (Lëtzebuergesch)</option>
+                            <option value="mk">Macedonian - (Македонски)</option>
+                            <option value="mai">Maithili - (मैथिली)</option>
+                            <option value="ms">Malay - (Bahasa Melayu)</option>
+                            <option value="ml">Malayalam - (മലയാളം)</option>
+                            <option value="mt">Maltese - (Malti)</option>
+                            <option value="mni">Manipuri - (ꯃꯅꯤꯄꯨꯔꯤ)</option>
+                            <option value="mr">Marathi - (मराठी)</option>
+                            <option value="mn">Mongolian - (Монгол)</option>
+                            <option value="ne">Nepali - (नेपाली)</option>
+                            <option value="nso">Northern Sotho - (Sesotho sa Leboa)</option>
+                            <option value="no">Norwegian (Norsk)</option>
+                            <option value="nb">Norwegian Bokmål - (Norsk bokmål)</option>
+                            <option value="nn">Norwegian Nynorsk - (Nynorsk)</option>
+                            <option value="oc">Occitan</option>
+                            <option value="or">Oriya - (ଓଡ଼ିଆ)</option>
+                            <option value="om">Oromo - (Afaan Oromoo)</option>
+                            <option value="os">Ossetian - (Ирон æвзаг)</option>
+                            <option value="ps">Pashto - (پښتو)</option>
+                            <option value="fa">Persian - (فارسی)</option>
+                            <option value="pl">Polish - (Polski)</option>
+                            <option value="pt">Portuguese - (Português)</option>
+                            <option value="pt-BR">Portuguese Brazil - (Português Brasil)</option>
+                            <option value="pt-PT">Portuguese Portugal - (Português Portugal)</option>
+                            <option value="pa">Punjabi - (ਪੰਜਾਬੀ)</option>
+                            <option value="qu">Quechua - (Runa Simi)</option>
+                            <option value="ro">Romanian - (Română)</option>
+                            <option value="mo">Romanian  Moldova - (Română Moldova)</option>
+                            <option value="rm">Romansh - (Rumantsch)</option>
+                            <option value="ru">Russian - (Русский)</option>
+                            <option value="sm">Samoan - (Gagana Samoa)</option>
+                            <option value="sat">Santali - (ᱥᱟᱱᱛᱟᱲᱤ)</option>
+                            <option value="sc">Sardinian - (Sardu)</option>
+                            <option value="gd">Scottish Gaelic - (Gàidhlig)</option>
+                            <option value="sr">Serbian - (Српски)</option>
+                            <option value="sh">Serbo_Croatian - (Srpskohrvatski)</option>
+                            <option value="sn">Shona - (ChiShona)</option>
+                            <option value="sd">Sindhi - (سنڌي)</option>
+                            <option value="si">Sinhala - (සිංහල)</option>
+                            <option value="sk">Slovak - (Slovenčina)</option>
+                            <option value="sl">Slovenian - (Slovenščina)</option>
+                            <option value="so">Somali - (Soomaali)</option>
+                            <option value="st">Southern - Sotho (Sesotho)</option>
+                            <option value="es">Spanish - (Español)</option>
+                            <option value="es-AR">Spanish  Argentina  - (Español Argentina)</option>
+                            <option value="es-419">Spanish  Latin America  - (Español Latinoamérica)</option>
+                            <option value="es-MX">Spanish  Mexico  - (Español  México)</option>
+                            <option value="es-ES">Spanish  Spain  - (Español España)</option>
+                            <option value="es-US">Spanish  United States  - (Español Estados Unidos)</option>
+                            <option value="su">Sundanese - (Basa Sunda)</option>
+                            <option value="sw">Swahili - (Kiswahili)</option>
+                            <option value="sv">Swedish - (Svenska)</option>
+                            <option value="tg">Tajik - (Тоҷикӣ)</option>
+                            <option value="ta">Tamil - (தமிழ்)</option>
+                            <option value="tt">Tatar - (Татар)</option>
+                            <option value="te">Telugu - (తెలుగు)</option>
+                            <option value="th">Thai - (ไทย)</option>
+                            <option value="ti">Tigrinya - (ትግርኛ)</option>
+                            <option value="to">Tongan - (Lea fakatonga)</option>
+                            <option value="tn">Tswana - (Setswana)</option>
+                            <option value="tr">Turkish - (Türkçe)</option>
+                            <option value="tk">Turkmen - (Türkmençe)</option>
+                            <option value="tw">Twi - (Twi)</option>
+                            <option value="udm">Udmurt - (Удмурт кыл)</option>
+                            <option value="uk">Ukrainian - (Українська)</option>
+                            <option value="ur">Urdu - (اردو)</option>
+                            <option value="ug">Uyghur - (ئۇيغۇرچە)</option>
+                            <option value="uz">Uzbek - (O'zbek)</option>
+                            <option value="ve">Venda - (Tshivenḓa)</option>
+                            <option value="vi">Vietnamese - (Tiếng Việt)</option>
+                            <option value="wa">Walloon - (Walon)</option>
+                            <option value="cy">Welsh - (Cymraeg)</option>
+                            <option value="fy">Western Frisian - (Frysk)</option>
+                            <option value="wo">Wolof - (Wollof)</option>
+                            <option value="xh">Xhosa - (isiXhosa)</option>
+                            <option value="yi">Yiddish - (ייִדיש)</option>
+                            <option value="yo">Yoruba - (Èdè Yorùbá)</option>
+                            <option value="za">Zhuang - (Saɯ cueŋƅ)</option>
+                            <option value="zu">Zulu - (isiZulu)</option>
+                        </select>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal" width="40rem" id="Modal3" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <select class="form-select" id="currency" name="currency">
+                            <option>select currency</option>
+                            <option value="AFN">Afghan Afghani</option>
+                            <option value="ALL">Albanian Lek</option>
+                            <option value="DZD">Algerian Dinar</option>
+                            <option value="AOA">Angolan Kwanza</option>
+                            <option value="ARS">Argentine Peso</option>
+                            <option value="AMD">Armenian Dram</option>
+                            <option value="AWG">Aruban Florin</option>
+                            <option value="AUD">Australian Dollar</option>
+                            <option value="AZN">Azerbaijani Manat</option>
+                            <option value="BSD">Bahamian Dollar</option>
+                            <option value="BHD">Bahraini Dinar</option>
+                            <option value="BDT">Bangladeshi Taka</option>
+                            <option value="BBD">Barbadian Dollar</option>
+                            <option value="BYN">Belarusian Ruble</option>
+                            <option value="BZD">Belize Dollar</option>
+                            <option value="BMD">Bermudan Dollar</option>
+                            <option value="BTN">Bhutanese Ngultrum</option>
+                            <option value="BTC">Bitcoin</option>
+                            <option value="BOB">Bolivian Boliviano</option>
+                            <option value="BAM">Bosnia-Herzegovina Convertible Mark</option>
+                            <option value="BWP">Botswanan Pula</option>
+                            <option value="BRL">Brazilian Real</option>
+                            <option value="GBP">British Pound Sterling</option>
+                            <option value="BND">Brunei Dollar</option>
+                            <option value="BGN">Bulgarian Lev</option>
+                            <option value="BIF">Burundian Franc</option>
+                            <option value="KHR">Cambodian Riel</option>
+                            <option value="CAD">Canadian Dollar</option>
+                            <option value="CVE">Cape Verdean Escudo</option>
+                            <option value="KYD">Cayman Islands Dollar</option>
+                            <option value="XOF">CFA Franc BCEAO</option>
+                            <option value="XAF">CFA Franc BEAC</option>
+                            <option value="XPF">CFP Franc</option>
+                            <option value="CLP">Chilean Peso</option>
+                            <option value="CNY">Chinese Yuan</option>
+                            <option value="COP">Colombian Peso</option>
+                            <option value="KMF">Comorian Franc</option>
+                            <option value="CDF">Congolese Franc</option>
+                            <option value="CRC">Costa Rican Colón</option>
+                            <option value="HRK">Croatian Kuna</option>
+                            <option value="CUC">Cuban Convertible Peso</option>
+                            <option value="CZK">Czech Koruna</option>
+                            <option value="DKK">Danish Krone</option>
+                            <option value="DJF">Djiboutian Franc</option>
+                            <option value="DOP">Dominican Peso</option>
+                            <option value="XCD">East Caribbean Dollar</option>
+                            <option value="EGP">Egyptian Pound</option>
+                            <option value="ERN">Eritrean Nakfa</option>
+                            <option value="ETB">Ethiopian Birr</option>
+                            <option value="EUR">Euro</option>
+                            <option value="FKP">Falkland Islands Pound</option>
+                            <option value="FJD">Fijian Dollar</option>
+                            <option value="GMD">Gambian Dalasi</option>
+                            <option value="GEL">Georgian Lari</option>
+                            <option value="GHS">Ghanaian Cedi</option>
+                            <option value="GIP">Gibraltar Pound</option>
+                            <option value="GTQ">Guatemalan Quetzal</option>
+                            <option value="GNF">Guinean Franc</option>
+                            <option value="GYD">Guyanaese Dollar</option>
+                            <option value="HTG">Haitian Gourde</option>
+                            <option value="HNL">Honduran Lempira</option>
+                            <option value="HKD">Hong Kong Dollar</option>
+                            <option value="HUF">Hungarian Forint</option>
+                            <option value="ISK">Icelandic Króna</option>
+                            <option value="INR">Indian Rupee</option>
+                            <option value="IDR">Indonesian Rupiah</option>
+                            <option value="IRR">Iranian Rial</option>
+                            <option value="IQD">Iraqi Dinar</option>
+                            <option value="ILS">Israeli New Sheqel</option>
+                            <option value="JMD">Jamaican Dollar</option>
+                            <option value="JPY">Japanese Yen</option>
+                            <option value="JOD">Jordanian Dinar</option>
+                            <option value="KZT">Kazakhstani Tenge</option>
+                            <option value="KES">Kenyan Shilling</option>
+                            <option value="KWD">Kuwaiti Dinar</option>
+                            <option value="KGS">Kyrgystani Som</option>
+                            <option value="LAK">Laotian Kip</option>
+                            <option value="LBP">Lebanese Pound</option>
+                            <option value="LSL">Lesotho Loti</option>
+                            <option value="LRD">Liberian Dollar</option>
+                            <option value="LYD">Libyan Dinar</option>
+                            <option value="MOP">Macanese Pataca</option>
+                            <option value="MKD">Macedonian Denar</option>
+                            <option value="MGA">Malagasy Ariary</option>
+                            <option value="MWK">Malawian Kwacha</option>
+                            <option value="MYR">Malaysian Ringgit</option>
+                            <option value="MVR">Maldivian Rufiyaa</option>
+                            <option value="MRU">Mauritanian Ouguiya</option>
+                            <option value="MUR">Mauritian Rupee</option>
+                            <option value="MXN">Mexican Peso</option>
+                            <option value="MDL">Moldovan Leu</option>
+                            <option value="MNT">Mongolian Tugrik</option>
+                            <option value="MAD">Moroccan Dirham</option>
+                            <option value="MZN">Mozambican Metical</option>
+                            <option value="MMK">Myanmar Kyat</option>
+                            <option value="NAD">Namibian Dollar</option>
+                            <option value="NPR">Nepalese Rupee</option>
+                            <option value="ANG">Netherlands Antillean Guilder</option>
+                            <option value="TWD">New Taiwan Dollar</option>
+                            <option value="NZD">New Zealand Dollar</option>
+                            <option value="NIO">Nicaraguan Córdoba</option>
+                            <option value="NGN">Nigerian Naira</option>
+                            <option value="KPW">North Korean Won</option>
+                            <option value="NOK">Norwegian Krone</option>
+                            <option value="OMR">Omani Rial</option>
+                            <option value="PKR">Pakistani Rupee</option>
+                            <option value="PAB">Panamanian Balboa</option>
+                            <option value="PGK">Papua New Guinean Kina</option>
+                            <option value="PYG">Paraguayan Guarani</option>
+                            <option value="PEN">Peruvian Sol</option>
+                            <option value="PHP">Philippine Peso</option>
+                            <option value="PLN">Polish Zloty</option>
+                            <option value="QAR">Qatari Rial</option>
+                            <option value="RON">Romanian Leu</option>
+                            <option value="RUB">Russian Ruble</option>
+                            <option value="RWF">Rwandan Franc</option>
+                            <option value="SAR">Saudi Riyal</option>
+                            <option value="SDG">Sudanese Pound</option>
+                            <option value="SRD">Surinamese Dollar</option>
+                            <option value="SZL">Swazi Lilangeni</option>
+                            <option value="SEK">Swedish Krona</option>
+                            <option value="CHF">Swiss Franc</option>
+                            <option value="STN">São Tomé and Príncipe Dobra</option>
+                            <option value="VES">Venezuelan Bolívar</option>
+                            <option value="ZMW">Zambian Kwacha</option>
+                        </select>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+        <img src="security.png" width="75%">
+    </div>
+    <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+        Yatra is part of Booking Holdings Inc., the world leader in online travel and related services.<br>
+      © 2020 Copyright:
+      <a class="text-dark" href="https://yatra.com/">yatra.com</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+
+
+</html>

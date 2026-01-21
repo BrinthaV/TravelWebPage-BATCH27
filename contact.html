@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="contactStyle.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+</head>
+<body>
+    <h1 class="contact">Register/Login to Connect with us</h1>
+    <div class="info-container">
+        <div class="existinguser">
+        <h2 style="text-decoration: underline;"><center>Existing User Login</center></h2>
+        <form>
+            <label> <span>*</span>User Name: </label>
+            <input type="text" id="exusername" required minlength="2">
+            <label> <span>*</span>Password: </label>
+            <input type="password" id="expwd" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                title="Must contain at least one  number and one uppercase and lowercase letter, and at least 8 or more characters" required><br><br>
+            <a href="#">forgot UserName</a>&nbsp;&nbsp;&nbsp;
+            <a href="#">forgot password</a><br><br>
+            <button>&nbsp;Submit</button>
+        </form>
+        </div><br>
+        <div class="newuser">
+        <h2 style="text-decoration: underline;"> <center>New User</center></h2>
+        <form>
+            <div class="new">
+                <label> Client Name: </label><br>
+                <label> <span>*</span>First Name: </label><input type="text" id="newname1" placeholder="Enter your FirstName" required minlength="2">
+                <label> Middle Name:</label><input type="text" id="newname2"placeholder="Enter your MiddleName">
+                <label> <span>*</span>Last Name: </label><input type="text"id="newname3" placeholder="Enter your LastName"required><br><br>
+            </div>
+            <div class="line">
+                <label><span>*</span>Email:</label>&emsp;&emsp;
+                    <input type="email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" title="must be in 'abc@xxxx.yyy' format" required>
+                <label for="location"><span>*</span>Location:</label>&emsp;&ensp;
+                    <select name="selectbox" id="selectbox" required>
+                        <option value="">Select your Location</option>
+                        <option>Chennai</option>
+                        <option>Coimbatore</option>
+                        <option>Madurai</option>
+                        <option>Trichy</option>
+                        <option>Tanjore</option>
+                        <option>Selam</option>
+                        <option>Pondichery</option>
+                        <option>Others</option>
+                    </select>&ensp;
+                <label><span>*</span>Gender:</label>&ensp;&ensp;&ensp;
+                    <label><input type="radio" name="gender" value="Male" required>Male</label>
+                    <label><input type="radio" name="gender" value="Female">Female</label><br><br>
+            </div>
+            <div class="line">
+            <label><span>*</span>Mobile No:</label>
+                <input type="tel" placeholder="XXX-XXX-XXX" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                title="Format: 123-456-7890" required>
+            <label>Telephone No:</label>
+                <input type="number" placeholder="Enter with country Code">&ensp;
+            
+            <label><span>*</span>Nationality:</label>
+            <label><input type="radio" name="nationality" value="Indian" required>Indian</label>
+            <label><input type="radio" name="nationality" value="NRI">NRI</label>
+            <label><input type="radio" name="nationality" value="Foreigner">Foreigner</label><br><br>
+            </div>
+            <div class="line">
+            <label><span>*</span>Date Of Birth:</label>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            <label><span>*</span>Appointment Date:</label>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            <label><span>*</span>Appointment Time:</label><br>
+                <input type="date" id="date" name="date" min="1980-01-01" max="2015-01-01" required>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            
+                <input type="date" id="appdate" name="appdate" min="2026-01-01" required>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            
+                <input type="time" id="appointment" name="appointment" min="09:00" max="18:00" required />
+                <small>Office hours are 9am to 6pm</small><br><br>
+            </div>
+            <div class="other">
+                <label>Hobbies:</label>
+                    <input type="checkbox">Reading
+                    <input type="checkbox">Dancing
+                    <input type="checkbox">Music
+                    <input type="checkbox">Cooking  
+                    <input type="checkbox">Others<br><br>
+                <label>Color of your choice:</label>
+                    <input type="color"><br><br>
+                <label for="address"><span>*</span>Address</label>
+                    <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                <label><span>*</span>Review:</label>
+                    <input type="range" required /><br><br>
+                <label>Website URL:</label>
+                    <input type="url" pattern="https?://.+" title="Include http://"><br><br>
+                <label for="message"><span>*</span>Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            
+                <button>&nbsp;Register</button>
+                <input type="reset" value="Reset">
+                <input type="button" id="cancel" onclick = "window.location.href='contact.html';" value="Calcel">
+            
+        </form>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="back">
+           <button id="myBtn" onclick = "window.location.href='index.html';">Back To Yatra</button>
+        </div>
+        <h2>Thank you</h2>
+    </footer>
+</body>
+</html>
